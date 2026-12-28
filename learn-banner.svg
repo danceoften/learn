@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" role="img" aria-label="Daniele Ziccardi - Corsi di informatica per le aziende">
+  <defs>
+    <linearGradient id="g0" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="35%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="45%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22C55E"/>
+      <stop offset="45%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+    <clipPath id="bannerClip">
+      <rect width="640" height="160" rx="16"/>
+    </clipPath>
+  </defs>
+  <rect width="640" height="160" rx="16" fill="#000000"/>
+  <g clip-path="url(#bannerClip)" opacity="0.45">
+    <path d="M-10 38 C 120 12, 240 66, 380 34 C 500 8, 580 54, 650 30" fill="none" stroke="url(#g0)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-10 74 C 140 100, 260 44, 410 76 C 520 100, 590 56, 650 74" fill="none" stroke="url(#g1)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-10 108 C 120 82, 260 134, 400 104 C 520 78, 580 124, 650 102" fill="none" stroke="url(#g2)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-10 138 C 130 118, 250 156, 390 134 C 510 114, 590 148, 650 132" fill="none" stroke="url(#g3)" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="320" y="76" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" letter-spacing="-0.5">Corporate IT Training Catalog</text>
+  <text x="320" y="108" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#CBD5E1">Daniele Ziccardi  ·  .NET · SQL &amp; NoSQL · Cloud · DevOps · Agile · AI</text>
+</svg>
